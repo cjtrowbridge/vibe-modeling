@@ -1,0 +1,21 @@
+{
+  "part": "comrade_torso_bottom_rev_0003",
+  "part_id": 0,
+  "plate_overhang": 7,
+  "rail_width": 23,
+  "frame_height": 7,
+  "inner_mount_spacing_x": 81,
+  "inner_mount_spacing_y": 49,
+  "plate_extension": 15,
+  "plate_thickness": 7,
+  "outer_hole_inset": 7,
+  "m3_clearance_d": 3.4,
+  "counterbore_d": 6.5,
+  "counterbore_depth": 3.2,
+  "flared": true,
+  "stack_clearance": 120,
+  "rise_fraction": 0.3333333333333333,
+  "wall_gauge": 7,
+  "plate_side_clearance": 0.5,
+  "uprights": true
+}

@@ -2,6 +2,9 @@
 
 Format: `created_at | path | title | summary`
 
+2026-12-09-20-44-00 | plans/past/2026-12-09-20-44-00_comrade-front-lcd.md | Mount the Hosyond 2004 LCD in the Comrade front upright | Center the visible display in the front face and verify a rear-mounted interface against the torso and the module.
+2026-12-09-20-33-44 | plans/past/2026-12-09-20-33-44_comrade-flared-torso-walls.md | Preview the Comrade torso walls at one-third stack height | Extend the bottom frame with a parametric four-direction 45-degree flare and review the mounting faces.
+2026-12-09-12-11-43 | plans/past/2026-12-09-12-11-43_comrade-torso-bottom-frame.md | Build the Comrade torso bottom frame | Model and verify a single open-center frame beneath the existing electronics baseplate.
 2026-10-18-22-35-09 | plans/past/2026-10-18-22-35-09_cicero-datacenter-definition.md | Define the Cicero datacenter design | Import the licensed full-size reference and document canonical negatives and void-aware joinery requirements.
 2026-10-16-21-00-00 | plans/past/2026-10-16-21-00-00_gravity-dovetails-and-flat-bed-slicing.md | Document gravity-seated dovetails and flat-bed slicing | Establish reusable joint and slicing workflows and map Cicero seam ownership before production geometry.
 2026-10-16-20-00-00 | plans/past/2026-10-16-20-00-00_cicero-artifact-cleanup.md | Remove superseded Cicero artifacts | Keep only current reference outputs and original imports, and synchronize documentation.

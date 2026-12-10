@@ -81,7 +81,7 @@ If the agent follows the included playbooks, it should also document what it cha
   - `parts.json` (multi-part designs): authoritative complete-build part IDs and names
   - `assembly.json` (new or modified multi-part designs): authoritative product/subassembly hierarchy, transforms, interfaces, and review views
   - `configs/rev_000N.json`: committed parameter sets
-  - Included designs: `example_box`, `helical`, `yagi`, `yagi_card`, `dtv_yagi`, `winegard_gm6000_logic_backplane`, `gigachad_xavier_void`, `cottage_pi6_plus`, `old_rca_display_baseplate`, `opi_zero_2w_carrier`, `comrade`, `cyberdeck`, `cyberdeck-2`, `6u_cyberdeck`, `micro_cyberdeck_case`, `raspberrypi5_case`, `fan_guard`, `ac_redirectors`, `solarpunk_exhaust`, `solarpunk_seed_tray`, `solarpunk_siphon_filter`
+  - Included designs: `example_box`, `helical`, `yagi`, `yagi_card`, `dtv_yagi`, `winegard_gm6000_logic_backplane`, `gigachad_xavier_void`, `cottage_pi6_plus`, `old_rca_display_baseplate`, `opi_zero_2w_carrier`, `comrade`, `comrade_torso_bottom`, `cyberdeck`, `cyberdeck-2`, `6u_cyberdeck`, `micro_cyberdeck_case`, `raspberrypi5_case`, `fan_guard`, `ac_redirectors`, `solarpunk_exhaust`, `solarpunk_seed_tray`, `solarpunk_siphon_filter`
   - [`6u_cyberdeck`](designs/6u_cyberdeck/README.md): standalone 254 x 293.9 x 80 mm four-quadrant 6U case with an internal rear-center bridge and two-piece lower-4U joystick/button cover; mutable `rev_0003` candidate. Physical coupon/calibration and slicer verification remain required before immutable publication.
   - The `solarpunk_*` designs are at mixed stages (seed_tray: scaffold, placeholder configs; siphon_filter: deferred; solarpunk_exhaust: scaffold, rev_0001 blockout built and audited); their canonical details live in `docs/solarpunk_series.md`
   - `cyberdeck-2`: fully enclosed 5U ten-inch-rack receiver (80 mm deep behind the rack) split into four printable quadrant leaves and joined by eight end-aligned M3 tongue/receiver seam stations with captive washers and hex nuts; thirty front rack holes, two internal equipment shelves, closed rear
@@ -370,6 +370,8 @@ embedded in one-off design notes:
   - Parametric Orange Pi Zero 2W mounting plate with a `2 mm` base, 4 mounting-hole-aligned studs, M3 through-holes, and underside head recesses for flush screw seating
 - `designs/comrade/`
   - Initial modular robot core base: a `111 x 79 x 7 mm` plate with an `81 x 49 mm` underside-recessed M3 electronics-stack pattern and four top-recessed M3 corner mounts for later modules
+- [Comrade torso bottom frame](designs/comrade_torso_bottom/README.md)
+  - Open-center 93 × 125 × 7 mm electronics mount and a parametric torso candidate with four outward-sloping 45° walls. The solid flare meets 173 × 205 mm uprights with open side and rear mounting frames, a centered rear-mounted Hosyond LCD on the front, and 120 mm headroom above the Pi plate.
 - `designs/lovelace/`
   - Concept-first workspace for a modular mechanical computer using composable 3D-printed logic cubes, synchronized motor-chain expansion, and magnetic cube-to-cube attachment
 - `designs/cyberdeck/`

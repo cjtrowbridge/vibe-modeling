@@ -38,3 +38,5 @@ python scripts/scad_build.py --design comrade --config designs/comrade/configs/r
 ```
 
 This is a single-part design, so it does not use a multipart `parts.json` manifest.
+
+The four outer M3 holes mount this plate to the [Comrade torso bottom frame](../comrade_torso_bottom/README.md). The short edges face front and back. The current UPS, Pi, NVMe/LLM 8850 and servo-controller HAT stack is estimated at 120 mm above the plate for torso layout.
