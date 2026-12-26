@@ -336,12 +336,18 @@ the insert lifted out (see the 5.3 no-inaccessible-cavities assumption).
 
 ### Pi integration and physical references
 
-The [firmware submodule](../designs/solarpunk_intelligence_hub/firmware)
-pins the [build guide and monitor](https://github.com/cjtrowbridge/solarpunk-greenhouse-intelligence/blob/bd807e701efb639a130e5ebbcc9cfe2ac23e3a0e/README.md).
+The [firmware README](https://github.com/cjtrowbridge/solarpunk-greenhouse-intelligence/blob/547c5e0726f7bff524fc73334db5762bad13df21/README.md)
+describes the intended greenhouse experience. A future installer should prepare
+the Pi and preserve local calibration. The proposed daemon supplies one state
+to a persistent ASCII face in the LCD’s upper-right corner, the local web
+dashboard and a read-only `/telemetry.json` snapshot for agents and devices.
+Future moisture probes are individually calibrated and associated with beds.
+The current monitor is a prototype. These features remain design proposals.
+
 It shares I²C on GPIO2/3 between the 3.3 V BMP280 or BME280 and a
-level-translated 5 V LCD. Only BME280 measures humidity. The 5 V PMS5003
+directly connected 3.3 V LCD. Only BME280 measures humidity. The 5 V PMS5003
 streams 3.3 V UART to GPIO15. CSI handles the camera. GPIO17 accepts optional
-conditioned 3.3 V active-low pulses for experimental CPM counting.
+verified 3.3 V active-low pulses for experimental CPM counting.
 
 The [front](../designs/solarpunk_intelligence_hub/front.jpg) and
 [side](../designs/solarpunk_intelligence_hub/side.jpg) show an assembled hub

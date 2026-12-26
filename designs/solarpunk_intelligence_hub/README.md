@@ -1,16 +1,10 @@
 # Solarpunk intelligence hub
 
-[Build, wire and start the Pi monitor](https://github.com/cjtrowbridge/solarpunk-greenhouse-intelligence/blob/bd807e701efb639a130e5ebbcc9cfe2ac23e3a0e/README.md)
-with the [front](front.jpg), [side](side.jpg), [LCD backpack](screen.jpg)
-and [Pi header](../../docs/pi-pinout.png) references.
-For the exact local guide and code, run this from the host repository root.
-
-```sh
-git submodule update --init -- designs/solarpunk_intelligence_hub/firmware
-```
-
-The [firmware checkout](firmware/) is independent of the CAD source. Use the
-standalone installation path in the guide for its systemd service.
+See the [initial Pi design and wiring reference](https://github.com/cjtrowbridge/solarpunk-greenhouse-intelligence/blob/547c5e0726f7bff524fc73334db5762bad13df21/README.md),
+[front](front.jpg), [side](side.jpg), [LCD backpack](screen.jpg)
+and [Pi header](../../docs/pi-pinout.png). The firmware submodule contains a
+prototype. The installer, LCD companion, dashboard and telemetry endpoint
+are proposed features.
 
 [Series specification and verification record](../../docs/solarpunk_series.md#6-design-solarpunk_intelligence_hub)
 
