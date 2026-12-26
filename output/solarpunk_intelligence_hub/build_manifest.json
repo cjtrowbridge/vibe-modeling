@@ -2,27 +2,27 @@
   "schema_version": 1,
   "build_scope": "complete",
   "design": "solarpunk_intelligence_hub",
-  "revision": "rev_0003",
+  "revision": "rev_0004",
   "destination": "current",
-  "generated_at_utc": "2026-09-23T04:34:45.221883+00:00",
+  "generated_at_utc": "2026-12-26T08:09:32.593833+00:00",
   "config": {
-    "path": "designs/solarpunk_intelligence_hub/configs/rev_0003.json",
-    "sha256": "f0df17dedb5a89ebcf12af4f1fb4af353ec851e3166927fec69a76ca08342675"
+    "path": "designs/solarpunk_intelligence_hub/configs/rev_0004.json",
+    "sha256": "aa4b7b28167fe2abfbfad1ae80336828ba735e91d15c4e1ec8c727d136954be0"
   },
   "parts_manifest": {
     "path": "designs/solarpunk_intelligence_hub/parts.json",
-    "sha256": "738def6dbaa33e4516c3d549c7c70ca1f58dcd6667fc95ac22b3f0029378b894"
+    "sha256": "eb4b77bb181a514aea3a54f7c858bd3baccd4170f3d69758befe599e31ba0a69"
   },
   "source": {
     "path": "designs/solarpunk_intelligence_hub/src",
-    "sha256": "f46cd9bdddce1a7d55bb0bd07759d92f454dcb256d9999199037d5c2fe136c8c",
+    "sha256": "c6b6acf934f7c6e384fda40c2eafb9fa4b284a6256230ac22fbee7e49dfcf374",
     "main_scad": "designs/solarpunk_intelligence_hub/src/main.scad"
   },
   "git": {
-    "commit": "0a109a7d278dd7c7df133f29d9655e598d731d8e",
+    "commit": "8d41d4c75539a9f12b3141cc5dc3e65818bf57b7",
     "dirty": true
   },
-  "openscad": "C:\\Program Files (x86)\\OpenSCAD\\openscad.exe",
+  "openscad": "/tmp/hubtools/usr/bin/openscad",
   "counts": {
     "parts": 2,
     "stl": 2,
@@ -33,194 +33,194 @@
     {
       "part_id": 1,
       "name": "solarpunk_intelligence_hub",
-      "output_name": "solarpunk_intelligence_hub_rev_0003"
+      "output_name": "solarpunk_intelligence_hub_rev_0004"
     },
     {
       "part_id": 2,
       "name": "backplane_blockout_mockup",
-      "output_name": "backplane_blockout_mockup_rev_0003"
+      "output_name": "backplane_blockout_mockup_rev_0004"
     }
   ],
   "artifacts": [
     {
-      "path": "backplane_blockout_mockup_rev_0003.png",
-      "bytes": 32245,
-      "sha256": "93399f18f666ef184a62e8c054d8e30487ede9a3b23fca970c443aade87ab7c3"
+      "path": "backplane_blockout_mockup_rev_0004.png",
+      "bytes": 30312,
+      "sha256": "220700aa3831d8a3a9dcf631d62001fde46f7f3ba04e923cc0b93d0efaf17472"
     },
     {
-      "path": "backplane_blockout_mockup_rev_0003.stl",
-      "bytes": 413793,
-      "sha256": "1e52ebbb0d8e5668517b23aad72b90f5830326dd956981dba629137cec4182ba"
+      "path": "backplane_blockout_mockup_rev_0004.stl",
+      "bytes": 1452448,
+      "sha256": "f0933c4b95dc2e6ea64dbd40b7216f97ce73608378831739526f3f72b2a004d1"
     },
     {
-      "path": "backplane_blockout_mockup_rev_0003_inspect_inside_bottom_iso.png",
-      "bytes": 16328,
-      "sha256": "236290dcac3c0920398f96feb9f541e1defb088b5bc233f017aa1297a30729da"
+      "path": "backplane_blockout_mockup_rev_0004_inspect_inside_bottom_iso.png",
+      "bytes": 25918,
+      "sha256": "82fc4850061dd7a2e2d3ffe8d63a313fdc8d7f61e5a29d56d21672e2896c6385"
     },
     {
-      "path": "backplane_blockout_mockup_rev_0003_inspect_inside_bottom_ortho.png",
-      "bytes": 5968,
-      "sha256": "e27d5c56873e262b3c7d5c893c8e252af47300b06b8fda04de6b1675708ddb08"
+      "path": "backplane_blockout_mockup_rev_0004_inspect_inside_bottom_ortho.png",
+      "bytes": 7325,
+      "sha256": "f7e27968942a0a6ba75e6f3415f78dea796f5719aac7e6e32df4db5a47923350"
     },
     {
-      "path": "backplane_blockout_mockup_rev_0003_iso_back_left.png",
-      "bytes": 32423,
-      "sha256": "3a763176d74222eb73d90ed472cb2bac23c4594810fef3d753c94e412ee99a18"
+      "path": "backplane_blockout_mockup_rev_0004_iso_back_left.png",
+      "bytes": 30035,
+      "sha256": "59c6617be65c9b2690c0157662be02dac9209bb1b067305f35d72cef9c73ecbe"
     },
     {
-      "path": "backplane_blockout_mockup_rev_0003_iso_back_right.png",
-      "bytes": 32038,
-      "sha256": "a797d1417438d5385a825d914a10e48b788779ea232519ae2575422ac9051111"
+      "path": "backplane_blockout_mockup_rev_0004_iso_back_right.png",
+      "bytes": 30088,
+      "sha256": "936a87f8af5e17c28fe764400e125215f6e0b6e0b52f1bee9905d893716e203d"
     },
     {
-      "path": "backplane_blockout_mockup_rev_0003_iso_bottom_back_left.png",
-      "bytes": 19536,
-      "sha256": "b0c4a9803ddb64bc0fe8c3ed2bb7f366233aa9f18e4378fcdc70047c4803fc74"
+      "path": "backplane_blockout_mockup_rev_0004_iso_bottom_back_left.png",
+      "bytes": 23447,
+      "sha256": "55319a975757f4a0090850c95b5f08d742a7f7387f5201ceaf0e69d239e9f9f1"
     },
     {
-      "path": "backplane_blockout_mockup_rev_0003_iso_bottom_back_right.png",
-      "bytes": 20705,
-      "sha256": "19ae29df906af7eaa56bb928de2be5b9cb723c1714ab7883848494280844df0d"
+      "path": "backplane_blockout_mockup_rev_0004_iso_bottom_back_right.png",
+      "bytes": 23540,
+      "sha256": "7e78b001b80d49f06821a66811975e6bb8197b06adfacc98651190ea8052e514"
     },
     {
-      "path": "backplane_blockout_mockup_rev_0003_iso_bottom_front_left.png",
-      "bytes": 20161,
-      "sha256": "52dce2fc97a0d41ee48a4e4ab87c8af462ad2ae5e6a61db051ba9cbb898451c2"
+      "path": "backplane_blockout_mockup_rev_0004_iso_bottom_front_left.png",
+      "bytes": 23851,
+      "sha256": "e5d8f30e3e6923724cf70fd48453f3024739b3aa54db5ecb4bad49dc4672c056"
     },
     {
-      "path": "backplane_blockout_mockup_rev_0003_iso_bottom_front_right.png",
-      "bytes": 19533,
-      "sha256": "2f43a02419307911ad889941e1aaa1efd67e57d647c2e040fe8c3cf985eb51e3"
+      "path": "backplane_blockout_mockup_rev_0004_iso_bottom_front_right.png",
+      "bytes": 23709,
+      "sha256": "e134487d95407219ba944506e47f4a0058a14ccdc0149c0f2dc5a8e3ee92501f"
     },
     {
-      "path": "backplane_blockout_mockup_rev_0003_iso_front_left.png",
-      "bytes": 31189,
-      "sha256": "a108fc6224deb3ef3f1af22278e6427bf6b95ae5682d3f443435f6c8218bedf6"
+      "path": "backplane_blockout_mockup_rev_0004_iso_front_left.png",
+      "bytes": 28263,
+      "sha256": "23454be4b97b53f36757524877e3eb442e2188dad8836ea1da572ed4192e7d2f"
     },
     {
-      "path": "backplane_blockout_mockup_rev_0003_iso_front_right.png",
-      "bytes": 32245,
-      "sha256": "93399f18f666ef184a62e8c054d8e30487ede9a3b23fca970c443aade87ab7c3"
+      "path": "backplane_blockout_mockup_rev_0004_iso_front_right.png",
+      "bytes": 30312,
+      "sha256": "220700aa3831d8a3a9dcf631d62001fde46f7f3ba04e923cc0b93d0efaf17472"
     },
     {
-      "path": "backplane_blockout_mockup_rev_0003_ortho_back.png",
-      "bytes": 5923,
-      "sha256": "5b872cf21f46af8777e6410f7eeba9919218895d77a037fff92ab9cabf700d8d"
+      "path": "backplane_blockout_mockup_rev_0004_ortho_back.png",
+      "bytes": 5929,
+      "sha256": "12ad473292bdc499f10502f22ef590d19349539f2aabf490c8ed9415bdf2e966"
     },
     {
-      "path": "backplane_blockout_mockup_rev_0003_ortho_bottom.png",
-      "bytes": 5968,
-      "sha256": "e27d5c56873e262b3c7d5c893c8e252af47300b06b8fda04de6b1675708ddb08"
+      "path": "backplane_blockout_mockup_rev_0004_ortho_bottom.png",
+      "bytes": 7325,
+      "sha256": "f7e27968942a0a6ba75e6f3415f78dea796f5719aac7e6e32df4db5a47923350"
     },
     {
-      "path": "backplane_blockout_mockup_rev_0003_ortho_front.png",
-      "bytes": 5915,
-      "sha256": "bb4e1e22ce2ae20b62d8a930bf5a63ec947d0b342a66cac52297addd7a4427f3"
+      "path": "backplane_blockout_mockup_rev_0004_ortho_front.png",
+      "bytes": 5921,
+      "sha256": "05aa7b6f4d03f01c48db0a132c173ef8cb55709a6976974196ca7b01d1349f29"
     },
     {
-      "path": "backplane_blockout_mockup_rev_0003_ortho_left.png",
-      "bytes": 5909,
-      "sha256": "8ccb5f96c6d37c3213ffa5051ffcfaee0b54d0deb6b6fddb9815471f9b6d666d"
+      "path": "backplane_blockout_mockup_rev_0004_ortho_left.png",
+      "bytes": 5910,
+      "sha256": "a6a778c6d6a7b4e7b4f878c047a70627867b29b10958b2040d77c6a15ae5f3d5"
     },
     {
-      "path": "backplane_blockout_mockup_rev_0003_ortho_right.png",
-      "bytes": 5916,
-      "sha256": "beb6cfaf558fa499333358126c4e400bf294c778ef17b7c13fd80bba065bc827"
+      "path": "backplane_blockout_mockup_rev_0004_ortho_right.png",
+      "bytes": 5910,
+      "sha256": "5c5e885f74c169f98a5cdcd93eb3ff4bee88d461b701b4ab09500bbf7938d32b"
     },
     {
-      "path": "backplane_blockout_mockup_rev_0003_ortho_top.png",
-      "bytes": 6158,
-      "sha256": "59ad29a7b5800be340a7ae3b712eed050338ee9f8856c78cc9040cace9ce428c"
+      "path": "backplane_blockout_mockup_rev_0004_ortho_top.png",
+      "bytes": 7548,
+      "sha256": "2e2476754575dd99027b3da37e741ba06cbe1dacb2906eea154d6a69f0c52cc0"
     },
     {
-      "path": "solarpunk_intelligence_hub_rev_0003.png",
-      "bytes": 54916,
-      "sha256": "f15aa80a94e1803c2fa7f62d9a4806f2666419f92bd0a4b29ce8685b43917d6a"
+      "path": "solarpunk_intelligence_hub_rev_0004.png",
+      "bytes": 26768,
+      "sha256": "f1f2b491f7479b5cac0f2e75f0203f9facaf0de0a62dca8362f960477339bbc1"
     },
     {
-      "path": "solarpunk_intelligence_hub_rev_0003.stl",
-      "bytes": 2903894,
-      "sha256": "6548152c42862672c1b4aff0caf6c87ebbbc174358057ba2ce3d5cf5004fd908"
+      "path": "solarpunk_intelligence_hub_rev_0004.stl",
+      "bytes": 1179329,
+      "sha256": "b80413c30819d505d673d7dc3bdf4bab15c215dcec921259f1f7090aa9518e9c"
     },
     {
-      "path": "solarpunk_intelligence_hub_rev_0003_inspect_inside_bottom_iso.png",
-      "bytes": 22136,
-      "sha256": "d6e4c49974b9c41b834b39ee28593b4080c545dcde20afc7bd768670b965d4d7"
+      "path": "solarpunk_intelligence_hub_rev_0004_inspect_inside_bottom_iso.png",
+      "bytes": 21414,
+      "sha256": "ecb3af46cfc41c1903a5c896ba514b4fcf1df2a37d623650ef7aef5c73dfe7f6"
     },
     {
-      "path": "solarpunk_intelligence_hub_rev_0003_inspect_inside_bottom_ortho.png",
+      "path": "solarpunk_intelligence_hub_rev_0004_inspect_inside_bottom_ortho.png",
+      "bytes": 7283,
+      "sha256": "97788b21ed265d01adf8d72926655543074057a279598bc9c37a4bc758b0b599"
+    },
+    {
+      "path": "solarpunk_intelligence_hub_rev_0004_iso_back_left.png",
+      "bytes": 25801,
+      "sha256": "7ebc806b297a9937a5cf16b92fa9a4cacdbafba4916ba1105729a2fa0f3bc2c2"
+    },
+    {
+      "path": "solarpunk_intelligence_hub_rev_0004_iso_back_right.png",
+      "bytes": 26976,
+      "sha256": "97e2c582f19b812d2b7c6318f0c20656a798494ea44f0b5c17a8fb96ae307a0e"
+    },
+    {
+      "path": "solarpunk_intelligence_hub_rev_0004_iso_bottom_back_left.png",
+      "bytes": 20653,
+      "sha256": "1550a9d2e2c84fcaa17570d28449173b7e3f7f555488180e63ff1fa0ac870376"
+    },
+    {
+      "path": "solarpunk_intelligence_hub_rev_0004_iso_bottom_back_right.png",
+      "bytes": 21297,
+      "sha256": "f80d732fef9fe2f2de39253a680c1dfe12dfb8901c33a4620a6dfe2b09eb3e71"
+    },
+    {
+      "path": "solarpunk_intelligence_hub_rev_0004_iso_bottom_front_left.png",
+      "bytes": 21450,
+      "sha256": "e11d51ed8ce6026b702735a7e717a519543f48c40578c50ffef1ff9280eea7d6"
+    },
+    {
+      "path": "solarpunk_intelligence_hub_rev_0004_iso_bottom_front_right.png",
+      "bytes": 20555,
+      "sha256": "cdc93ee064177182df8e183f146953225b9a4ed5df9fe1ef59ce51851558946b"
+    },
+    {
+      "path": "solarpunk_intelligence_hub_rev_0004_iso_front_left.png",
+      "bytes": 26725,
+      "sha256": "66532a9e70edf968afaff0eb5f3a83870ae86152944b2e69a5cf6c3c793420ae"
+    },
+    {
+      "path": "solarpunk_intelligence_hub_rev_0004_iso_front_right.png",
+      "bytes": 26768,
+      "sha256": "f1f2b491f7479b5cac0f2e75f0203f9facaf0de0a62dca8362f960477339bbc1"
+    },
+    {
+      "path": "solarpunk_intelligence_hub_rev_0004_ortho_back.png",
+      "bytes": 5859,
+      "sha256": "de3eaf1be266d0d2b041d2398aab25b7ff51d9782a72de6de72f6ce81e3f52dd"
+    },
+    {
+      "path": "solarpunk_intelligence_hub_rev_0004_ortho_bottom.png",
+      "bytes": 7283,
+      "sha256": "97788b21ed265d01adf8d72926655543074057a279598bc9c37a4bc758b0b599"
+    },
+    {
+      "path": "solarpunk_intelligence_hub_rev_0004_ortho_front.png",
+      "bytes": 5859,
+      "sha256": "de3eaf1be266d0d2b041d2398aab25b7ff51d9782a72de6de72f6ce81e3f52dd"
+    },
+    {
+      "path": "solarpunk_intelligence_hub_rev_0004_ortho_left.png",
       "bytes": 5858,
-      "sha256": "a54e1ec41e068e225a2accfe3a5f5adaa57184443e5b66bff1b5e6e3b4d59d14"
+      "sha256": "ec4bb70620fbcbe4ba7169f306d908b2567e72aef532ba8526d2f312feff1f6b"
     },
     {
-      "path": "solarpunk_intelligence_hub_rev_0003_iso_back_left.png",
-      "bytes": 51484,
-      "sha256": "047a08850d786b0a472edb05f244735ed6557985ba06e3a46f40e414c925e5a8"
-    },
-    {
-      "path": "solarpunk_intelligence_hub_rev_0003_iso_back_right.png",
-      "bytes": 54105,
-      "sha256": "27f78741cc2d60ad70f6baed4748ef99d6d59e0bfeaafd9c66ca877e9bd6e18f"
-    },
-    {
-      "path": "solarpunk_intelligence_hub_rev_0003_iso_bottom_back_left.png",
-      "bytes": 19995,
-      "sha256": "b5086f43292bf065384bfd2a0bee932b17d27cd56ed9e5d6a55bfe34fc589990"
-    },
-    {
-      "path": "solarpunk_intelligence_hub_rev_0003_iso_bottom_back_right.png",
-      "bytes": 21390,
-      "sha256": "d4e1d4721835ee0087a8e4066923a644935d00ed613fd4695be69563b5793ab6"
-    },
-    {
-      "path": "solarpunk_intelligence_hub_rev_0003_iso_bottom_front_left.png",
-      "bytes": 20432,
-      "sha256": "898c8a825de4f16cf23cd78690bff96b203f6d5d667adf9fb8ad03dd5a6390a3"
-    },
-    {
-      "path": "solarpunk_intelligence_hub_rev_0003_iso_bottom_front_right.png",
-      "bytes": 20838,
-      "sha256": "10bc00c30b194fa681b7b23bcfa3dbc837c475942072eccea6707bce9b329fba"
-    },
-    {
-      "path": "solarpunk_intelligence_hub_rev_0003_iso_front_left.png",
-      "bytes": 56018,
-      "sha256": "241f973b462afd46a84528c364bb93e73867f80d34331f628e47dd3edcc727ec"
-    },
-    {
-      "path": "solarpunk_intelligence_hub_rev_0003_iso_front_right.png",
-      "bytes": 54916,
-      "sha256": "f15aa80a94e1803c2fa7f62d9a4806f2666419f92bd0a4b29ce8685b43917d6a"
-    },
-    {
-      "path": "solarpunk_intelligence_hub_rev_0003_ortho_back.png",
-      "bytes": 6462,
-      "sha256": "91431088aaaadceffa94723bb6120b10fba8146c108346bb6b8399f93164e810"
-    },
-    {
-      "path": "solarpunk_intelligence_hub_rev_0003_ortho_bottom.png",
+      "path": "solarpunk_intelligence_hub_rev_0004_ortho_right.png",
       "bytes": 5858,
-      "sha256": "a54e1ec41e068e225a2accfe3a5f5adaa57184443e5b66bff1b5e6e3b4d59d14"
+      "sha256": "ec4bb70620fbcbe4ba7169f306d908b2567e72aef532ba8526d2f312feff1f6b"
     },
     {
-      "path": "solarpunk_intelligence_hub_rev_0003_ortho_front.png",
-      "bytes": 6463,
-      "sha256": "8f65680199781070de568013fc68315fb2b7943e511f6cc8a933ac35459aacfa"
-    },
-    {
-      "path": "solarpunk_intelligence_hub_rev_0003_ortho_left.png",
-      "bytes": 6400,
-      "sha256": "e10903fa60c486bfa8502e2dc9640081442afccf2fc11476c58003391c36dc74"
-    },
-    {
-      "path": "solarpunk_intelligence_hub_rev_0003_ortho_right.png",
-      "bytes": 6458,
-      "sha256": "f19cf5e6fbed54ba6d07a9895d51f4555d054771d0feec35d8abc4cc2e6270fe"
-    },
-    {
-      "path": "solarpunk_intelligence_hub_rev_0003_ortho_top.png",
-      "bytes": 10050,
-      "sha256": "5e79d038a317f6d7781da966f3b56efa36a739bbd6404947bebf87542dd7f2c2"
+      "path": "solarpunk_intelligence_hub_rev_0004_ortho_top.png",
+      "bytes": 8713,
+      "sha256": "2e8de2b26444c9c04c8f0200b1de111d1fedf206b38addbb68c342b0d0050a84"
     }
   ]
 }

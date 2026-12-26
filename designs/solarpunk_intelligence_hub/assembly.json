@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "primary_assembly": "product_assembly",
+  "review_dispatch_id": 90,
+  "assemblies": [
+    {
+      "assembly_id": "product_assembly",
+      "role": "product",
+      "members": [
+        {
+          "assembly_id": "primary_subassembly",
+          "transform": {
+            "translate": [
+              0,
+              0,
+              0
+            ],
+            "rotate": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "assembly_id": "primary_subassembly",
+      "role": "hanging_plate",
+      "members": [
+        {
+          "part_id": 1,
+          "transform": {
+            "translate": [
+              169,
+              0,
+              7
+            ],
+            "rotate": [
+              0,
+              180,
+              0
+            ]
+          }
+        },
+        {
+          "part_id": 2,
+          "role": "reference_only",
+          "transform": {
+            "translate": [
+              0,
+              0,
+              0
+            ],
+            "rotate": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "interfaces": [
+    {
+      "interface_id": "hanging_slots",
+      "owner_assembly": "primary_subassembly",
+      "type": "structural_mount",
+      "split_policy": "intentionally_terminated",
+      "local_frame": {
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "engages_parts": [
+        "solarpunk_intelligence_hub"
+      ]
+    }
+  ],
+  "views": [
+    {
+      "name": "front",
+      "projection": "o",
+      "camera": [
+        84.5,
+        97,
+        3.5,
+        0,
+        0,
+        0,
+        700
+      ],
+      "assembly_view": "product",
+      "assembly_view_id": 0,
+      "show_proxies": true
+    },
+    {
+      "name": "isometric",
+      "projection": "o",
+      "camera": [
+        84.5,
+        97,
+        3.5,
+        48,
+        0,
+        25,
+        700
+      ],
+      "assembly_view": "product",
+      "assembly_view_id": 0,
+      "show_proxies": true
+    },
+    {
+      "name": "rear",
+      "projection": "o",
+      "camera": [
+        84.5,
+        97,
+        3.5,
+        180,
+        0,
+        180,
+        700
+      ],
+      "assembly_view": "product",
+      "assembly_view_id": 0,
+      "show_proxies": false
+    },
+    {
+      "name": "camera_section",
+      "projection": "o",
+      "camera": [
+        84.5,
+        146.32,
+        3.5,
+        105,
+        0,
+        0,
+        700
+      ],
+      "assembly_view": "section",
+      "assembly_view_id": 1,
+      "show_proxies": false
+    }
+  ],
+  "view_sets": {
+    "compact": [
+      "front",
+      "isometric"
+    ],
+    "full": [
+      "front",
+      "isometric",
+      "rear",
+      "camera_section"
+    ]
+  },
+  "geometry_exports": []
+}

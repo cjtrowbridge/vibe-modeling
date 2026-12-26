@@ -26,8 +26,8 @@
 
 | Design | Status | Role |
 |---|---|---|
-| `solarpunk_intelligence_hub` | rev_0002 built and audited (2026-09-20) | Electrical/IoT mounting hub: single flat hanging plate carrying the series electronics on one standoff plane |
-| `solarpunk_intelligence_breakout` | `rev_0001` built and verified (2026-09-25, updated with Ø5 zip-tie grid same day) | Blank companion backplane: same 169 × 194 × 3 mm envelope and hanging interface as the hub, but without component mounting holes, outlines, labels, or collars; carries a uniform 8 × 9 Ø5 zip-tie hole grid |
+| `solarpunk_intelligence_hub` | rev_0004 candidate audited (2026-12-26) | 7 mm hanging plate with recessed hardware, Pi, camera, screen and tied breadboard |
+| `solarpunk_intelligence_breakout` | `rev_0001` built and verified (2026-09-25, updated with Ø5 zip-tie grid same day) | Blank companion backplane: same envelope and hanging interface as hub rev_0003, but without component mounting holes, outlines, labels, or collars; carries a uniform 8 × 9 Ø5 zip-tie hole grid |
 | `solarpunk_seed_tray` | scaffold complete; placeholder configs, Phase 1 measurement pending | Per-tray converter: TPU flood tray with integrated bell siphon |
 | `solarpunk_exhaust` | scaffold in phase (rev_0001, plan V4 + V5 magnet-pocket addendum + V6 corner chamfer / front-face recesses, rebuilt + audited 2026-09-23); placeholder config pending fan measurement | 120 mm fan mounting plate over the ventilation screen: Ø116 airflow opening, adjacent-edge velcro bands, 8 front-face magnet recesses (V5, flipped front in V6), 45-degree top-left corner chamfer (V6) |
 | `solarpunk_siphon_filter` | deferred | Siphon-based filtration stage between return manifold and reservoir |
@@ -334,10 +334,66 @@ the insert lifted out (see the 5.3 no-inaccessible-cavities assumption).
 
 ## 6. Design: `solarpunk_intelligence_hub`
 
-- **Status:** rev_0003 built, audited, and installed (2026-09-22); complete
+### rev_0004 candidate and assembly review · 2026-12-26
+
+The last print reportedly warped. Thickness increased from 3 to 7 mm while
+retaining the 169 × 194 mm footprint and both bands of four 20 × 5 mm strap
+slots at x = 20, 63, 106, 149 and y = 5.5, 188.5 mm. The upper band supports
+the continuous plate and the lower band stabilizes it. No relay positions,
+standoffs or raised markings remain. Material, print settings, bow and actual
+hanging loads are unknown. Increased thickness has yet to be tested for warp.
+
+Front coordinates in mm from bottom left, with the component face toward you.
+The printable STL is turned over about Y (x becomes 169 − x) to put the flat
+face on the bed. All rear cuts open upward.
+
+| Component | Center | Body | Centered hole spans |
+|---|---|---|---|
+| Portrait Pi | 33, 71.78 | 60 × 90 | 48 × 58 |
+| Camera | 33, 151.32 | 25 × 25 | 21 × 12 |
+| Screen | 116, 147 | 100 × 62 | 93 × 54 |
+| Breadboard | 116, 61 | 100 × 60 nominal | Tie centers at x = 91, 141 and y = 23, 99 |
+
+Insert twelve screws from behind through Ø3.2 holes with Ø7 × 3.5 flat
+counterbores. Heads up to Ø6 × 3 leave 0.5 nominal radial and rear clearance.
+Rear driver access is open before hanging. Route two ties through the four
+Ø10 holes along 6 × 2 rear channels, locks on front. A 5 × 1.5 strap leaves
+0.5 rear clearance. Check the actual breadboard size and occupied contacts.
+Before a full print, test uncertain hardware on a cropped mounting hole and
+strap path using the same slicer settings. Check PCB underside pins, fastener
+length, connectors, tie bends and cable access. Inspect first-layer contact
+and pocket floors in the slicer. Check the cooled back against a straightedge
+with hardware fitted before placing against plastic. Physical fit, slicer
+behavior, support strength and flatness remain unverified.
+
+**Digital review by Codex.** The full `assembly_review_manifest.json` in
+`output/solarpunk_intelligence_hub/` binds source, config, parts, assembly
+and STL hashes to build manifest SHA-256
+`09d0579ae9e2c073ffa010b5360231aa8cc25c46d0ff31d2341c5b469fbc446a`.
+The audited complete build for `configs/rev_0004.json` has two STLs and 34
+PNGs plus four assembly PNGs and two manifests. Product assembly →
+hanging plate → part 1 only for printing. Part 2 is a standalone reference
+view including the plate, with illustrative component heights. Review of the
+installed views, rear and camera section found no missing components, footprint
+collisions or interrupted slots. Front view uses the component coordinate
+system. The rear view shows the strap paths.
+
+Both meshes have one connected shell with paired, oppositely oriented edges
+and Euler characteristic −46 (24 openings). The plate has 7,436 triangles.
+Mesh checks confirmed all bore and pocket rings, channel ends, floor elevations
+and slot corners. Minimum wall and overlap parameters are 3 mm. Structural
+joins are inapplicable. Pairwise cut envelopes and outer margins passed.
+Minimum rim is 3 mm at the slots and right screen pockets. Camera pockets
+leave 5 mm between them. Remaining floors measure 3.5 mm under heads and
+5 mm under ties. No immutable publication or physical approval.
+
+### Historical rev_0003 baseline (superseded)
+
+The following describes the earlier relay layout retained in `src/legacy/`.
+
+- **Status:** rev_0003 previously built, audited, and installed (2026-09-22); complete
   manifest in `output/solarpunk_intelligence_hub/` (2 STL + 34 PNG +
-  `build_manifest.json`; `scad_build_all.py --audit-only` passes; the
-  "Rebuild stale CAD designs" task lists the design `CURRENT`). rev_0003
+  `build_manifest.json`; `scad_build_all.py --audit-only` passes; the design was current at that time). rev_0003
   corrects the four component mounting-hole patterns to the user-provided
   spans (relay 45 × 65, Pi 58 × 48, screen 93 × 54, camera 21 × 12),
   replacing rev_0001's fabricated uniform-inset rule (relay 34 × 55, Pi
@@ -413,7 +469,7 @@ the insert lifted out (see the 5.3 no-inaccessible-cavities assumption).
   plate plus 8 through-slots. OpenSCAD's `Volumes: 2` export summary is the
   known report quirk (see `solarpunk_intelligence_hub`, journal 2026-09-20),
   not a second shell.
-- **Role:** blank companion backplane for the intelligence hub — same
+- **Role:** blank companion backplane for intelligence hub rev_0003 — same
   169 × 194 × 3 mm envelope and mirrored hanging-band interface, but without
   any component mounting holes, raised outlines, text labels, or standoff
   collars. Provides open real estate for components that don't fit on the
@@ -530,8 +586,7 @@ the insert lifted out (see the 5.3 no-inaccessible-cavities assumption).
   chamfer face to the fan-box top-left corner (V6 — the fan box is a
   reference part, not plate material; the cut reaches that corner at
   leg = 22).
-- **Assembly governance:** this design has an `assembly.json` (contrast
-  `solarpunk_intelligence_hub`, which is standalone with no `assembly.json`):
+- **Assembly governance:** this design has an `assembly.json` defining
   primary `exhaust_system`, subassembly `exhaust_mount_assembly`, 2 parts, 3
   interfaces, 2 views. The assembly review manifest is bound to the build
   manifest hash and both STL hashes.

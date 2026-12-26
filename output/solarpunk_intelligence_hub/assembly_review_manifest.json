@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "design": "solarpunk_intelligence_hub",
+  "primary_assembly": "product_assembly",
+  "view_set": "full",
+  "generated_at_utc": "2026-12-26T08:10:22.491609+00:00",
+  "config": {
+    "path": "designs/solarpunk_intelligence_hub/configs/rev_0004.json",
+    "sha256": "aa4b7b28167fe2abfbfad1ae80336828ba735e91d15c4e1ec8c727d136954be0"
+  },
+  "parts_manifest": {
+    "path": "designs/solarpunk_intelligence_hub/parts.json",
+    "sha256": "eb4b77bb181a514aea3a54f7c858bd3baccd4170f3d69758befe599e31ba0a69"
+  },
+  "assembly_contract": {
+    "path": "designs/solarpunk_intelligence_hub/assembly.json",
+    "sha256": "b66884a96384b524c5e1c1eb3619d0bca84781e83ad5d97f2aec14fc7a7d002e"
+  },
+  "source": {
+    "path": "designs/solarpunk_intelligence_hub/src",
+    "sha256": "c6b6acf934f7c6e384fda40c2eafb9fa4b284a6256230ac22fbee7e49dfcf374",
+    "main_scad": "designs/solarpunk_intelligence_hub/src/main.scad"
+  },
+  "printable_build": {
+    "path": "output/solarpunk_intelligence_hub/build_manifest.json",
+    "directory": "output/solarpunk_intelligence_hub",
+    "sha256": "09d0579ae9e2c073ffa010b5360231aa8cc25c46d0ff31d2341c5b469fbc446a",
+    "counts": {
+      "parts": 2,
+      "stl": 2,
+      "png": 34,
+      "artifacts": 36
+    },
+    "stl_artifacts": [
+      {
+        "part_id": 1,
+        "name": "solarpunk_intelligence_hub",
+        "path": "solarpunk_intelligence_hub_rev_0004.stl",
+        "bytes": 1179329,
+        "sha256": "b80413c30819d505d673d7dc3bdf4bab15c215dcec921259f1f7090aa9518e9c"
+      },
+      {
+        "part_id": 2,
+        "name": "backplane_blockout_mockup",
+        "path": "backplane_blockout_mockup_rev_0004.stl",
+        "bytes": 1452448,
+        "sha256": "f0933c4b95dc2e6ea64dbd40b7216f97ce73608378831739526f3f72b2a004d1"
+      }
+    ]
+  },
+  "git": {
+    "commit": "8d41d4c75539a9f12b3141cc5dc3e65818bf57b7",
+    "dirty": true
+  },
+  "counts": {
+    "png": 4,
+    "stl": 0,
+    "artifacts": 4
+  },
+  "artifacts": [
+    {
+      "path": "product_assembly_camera_section.png",
+      "bytes": 6401,
+      "sha256": "41db3e7afa4ab7247bf0bac918e846a39da11a446a051dadb2a9854bec4f4df7"
+    },
+    {
+      "path": "product_assembly_front.png",
+      "bytes": 7330,
+      "sha256": "cd36189ee7094db32bbe55e80950a43bd959e8666ede3c83992225dbfe7ac3c7"
+    },
+    {
+      "path": "product_assembly_isometric.png",
+      "bytes": 30276,
+      "sha256": "fc13d2763dc2491aebb6e6ad54daf0676739cd040a8c183e6e24a4c4b38ee61a"
+    },
+    {
+      "path": "product_assembly_rear.png",
+      "bytes": 8713,
+      "sha256": "2e8de2b26444c9c04c8f0200b1de111d1fedf206b38addbb68c342b0d0050a84"
+    }
+  ]
+}

@@ -2,6 +2,7 @@
 
 Format: `created_at | path | title | summary`
 
+2026-12-26-00-05-23 | plans/past/2026-12-26-00-05-23_solarpunk-intelligence-hub-rev-0004.md | Solarpunk intelligence hub rev_0004 | Thicken the hanging plate, recess hardware and add a tied breadboard beside the Pi and camera.
 2026-12-10-10-58-11 | plans/past/2026-12-10-10-58-11_comrade-header-cable-chases.md | Widen the Pi baseplate header cable chases | Size both rounded passages for a 55 mm header and verify installed clearance.
 2026-12-10-10-39-38 | plans/past/2026-12-10-10-39-38_comrade-shoulder-screw-access.md | Clear the front shoulder screw paths | Shorten and lower both upper torso battery dividers and verify shoulder tool access.
 2026-12-10-10-29-15 | plans/past/2026-12-10-10-29-15_comrade-routing-and-orientation.md | Route Comrade ties and wires and mark torso orientation | Recess both shoulder strap returns, label both torso halves and identify the Pi baseplate with dedicated wire passages.
