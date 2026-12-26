@@ -51,6 +51,13 @@ If the agent follows the included playbooks, it should also document what it cha
 
 ## Repository layout
 
+- [Solarpunk intelligence hub](designs/solarpunk_intelligence_hub/README.md)
+  - Its [Pi software and build guide](https://github.com/cjtrowbridge/solarpunk-greenhouse-intelligence#readme)
+    live in the `designs/solarpunk_intelligence_hub/firmware/` submodule.
+    From the repository root run
+    `git submodule update --init -- designs/solarpunk_intelligence_hub/firmware`
+    to check out the matching version.
+
 - `agentic-pipelines/`
   - Pinned upstream Agentic Pipelines baseline and fallback source. This host
     intentionally uses `./agentic-pipelines`, not upstream's `./pipelines` path.

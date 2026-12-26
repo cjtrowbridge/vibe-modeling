@@ -334,6 +334,24 @@ the insert lifted out (see the 5.3 no-inaccessible-cavities assumption).
 
 ## 6. Design: `solarpunk_intelligence_hub`
 
+### Pi integration and physical references
+
+The [firmware submodule](../designs/solarpunk_intelligence_hub/firmware)
+pins the [build guide and monitor](https://github.com/cjtrowbridge/solarpunk-greenhouse-intelligence/blob/bd807e701efb639a130e5ebbcc9cfe2ac23e3a0e/README.md).
+It shares I²C on GPIO2/3 between the 3.3 V BMP280 or BME280 and a
+level-translated 5 V LCD. Only BME280 measures humidity. The 5 V PMS5003
+streams 3.3 V UART to GPIO15. CSI handles the camera. GPIO17 accepts optional
+conditioned 3.3 V active-low pulses for experimental CPM counting.
+
+The [front](../designs/solarpunk_intelligence_hub/front.jpg) and
+[side](../designs/solarpunk_intelligence_hub/side.jpg) show an assembled hub
+with a cooler, breadboard extender and strapped PMS5003. Allow space beyond the
+plate for the LCD edge and clearance behind it for the
+[backpack](../designs/solarpunk_intelligence_hub/screen.jpg).
+See the [header diagram](pi-pinout.png) for BCM and physical numbering.
+These photos do not establish rear flatness, electrical testing or print settings.
+The sensor mounts and optional external counter are outside the printable model.
+
 ### rev_0004 candidate and assembly review · 2026-12-26
 
 The last print reportedly warped. Thickness increased from 3 to 7 mm while

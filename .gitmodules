@@ -1,3 +1,6 @@
 [submodule "agentic-pipelines"]
 	path = agentic-pipelines
 	url = https://github.com/cjtrowbridge/agentic-pipelines.git
+[submodule "designs/solarpunk_intelligence_hub/firmware"]
+	path = designs/solarpunk_intelligence_hub/firmware
+	url = https://github.com/cjtrowbridge/solarpunk-greenhouse-intelligence.git

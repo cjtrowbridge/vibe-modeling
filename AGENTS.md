@@ -179,6 +179,10 @@ Keep the documented repository layout synchronized with `README.md`:
 - `references/`: operational guidance and engineering material namespaced under `references/engineering/`.
 - `scripts/`: automation, including CAD tools.
 - `designs/`: committed OpenSCAD source and configs.
+  - `designs/solarpunk_intelligence_hub/firmware/` is a separate Git submodule
+    for the [Pi runtime and builder guide](https://github.com/cjtrowbridge/solarpunk-greenhouse-intelligence).
+    Publish the firmware commit before publishing a host pointer to it.
+    This is independent of the upstream framework submodule.
 - `output/`: generated current/scratch outputs.
 - `revisions/`: generated numbered snapshots.
 - `docs/`: supplemental artifacts, including `docs/solarpunk_series.md`, the
