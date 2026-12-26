@@ -2,6 +2,13 @@
 
 Format: `created_at | path | title | summary`
 
+2026-12-10-10-58-11 | plans/past/2026-12-10-10-58-11_comrade-header-cable-chases.md | Widen the Pi baseplate header cable chases | Size both rounded passages for a 55 mm header and verify installed clearance.
+2026-12-10-10-39-38 | plans/past/2026-12-10-10-39-38_comrade-shoulder-screw-access.md | Clear the front shoulder screw paths | Shorten and lower both upper torso battery dividers and verify shoulder tool access.
+2026-12-10-10-29-15 | plans/past/2026-12-10-10-29-15_comrade-routing-and-orientation.md | Route Comrade ties and wires and mark torso orientation | Recess both shoulder strap returns, label both torso halves and identify the Pi baseplate with dedicated wire passages.
+2026-12-10-10-21-08 | plans/past/2026-12-10-10-21-08_clean-comrade-revision-artifacts.md | Clean superseded Comrade revision artifacts | Retire the one-piece torso package and stale revision files while preserving the current Pi plate and audited split torso.
+2026-12-10-10-15-56 | plans/past/2026-12-10-10-15-56_comrade-front-interface-and-through-bolts.md | Flatten the Comrade front and through-bolt the torso joint | Replace the integrated display nose with a front module interface and give each torso joint bolt a flat accessible nut seat.
+2026-12-10-10-02-27 | plans/past/2026-12-10-10-02-27_split-comrade-torso.md | Split and compact the Comrade torso for flat-bed printing | Build the mid and upper chassis as separate mating print leaves, with shallow front and rear flares and a pass-through upper base.
+2026-12-10-09-45-58 | plans/past/2026-12-10-09-45-58_comrade-structural-battery-cradles.md | Integrate solid-backed twin battery cradles into the Comrade torso | Widen the chassis around two on-edge LiPo packs with filled supports, inward wire exits and removable straps.
 2026-12-09-20-44-00 | plans/past/2026-12-09-20-44-00_comrade-front-lcd.md | Mount the Hosyond 2004 LCD in the Comrade front upright | Center the visible display in the front face and verify a rear-mounted interface against the torso and the module.
 2026-12-09-20-33-44 | plans/past/2026-12-09-20-33-44_comrade-flared-torso-walls.md | Preview the Comrade torso walls at one-third stack height | Extend the bottom frame with a parametric four-direction 45-degree flare and review the mounting faces.
 2026-12-09-12-11-43 | plans/past/2026-12-09-12-11-43_comrade-torso-bottom-frame.md | Build the Comrade torso bottom frame | Model and verify a single open-center frame beneath the existing electronics baseplate.

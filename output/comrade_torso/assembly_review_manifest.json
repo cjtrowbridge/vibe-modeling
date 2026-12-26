@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "design": "comrade_torso",
+  "primary_assembly": "torso",
+  "view_set": "full",
+  "generated_at_utc": "2026-12-10T18:42:36.929854+00:00",
+  "config": {
+    "path": "designs/comrade_torso/configs/rev_0004.json",
+    "sha256": "ad0cc6171330baa2d0934735e5b90ae9c5117b3dae745bedb3bcb2a1947ae8c7"
+  },
+  "parts_manifest": {
+    "path": "designs/comrade_torso/parts.json",
+    "sha256": "392cd05b96685fe832495804546a2920d19abab265123617ce06133059fa575b"
+  },
+  "assembly_contract": {
+    "path": "designs/comrade_torso/assembly.json",
+    "sha256": "dfe11f622d677e05117a686bd83a17c6f6b06232555ab77d9e004766debe1f0b"
+  },
+  "source": {
+    "path": "designs/comrade_torso/src",
+    "sha256": "20cc2fdd497dd2ce318f4920618c4b66c89da73e15a4e4114540d37262d07aee",
+    "main_scad": "designs/comrade_torso/src/main.scad"
+  },
+  "printable_build": {
+    "path": "output/comrade_torso/build_manifest.json",
+    "directory": "output/comrade_torso",
+    "sha256": "f063856c6a5d0c25a99a8dddc15fa6ca3563c8a8c71fd304a4ef63133eadc85f",
+    "counts": {
+      "parts": 2,
+      "stl": 2,
+      "png": 34,
+      "artifacts": 36
+    },
+    "stl_artifacts": [
+      {
+        "part_id": 1,
+        "name": "mid_torso",
+        "path": "mid_torso_rev_0004.stl",
+        "bytes": 906320,
+        "sha256": "a6168ccb86446f42382fd726cf8f0f468f6926571eb1f64d2e09a3f7b78fa727"
+      },
+      {
+        "part_id": 2,
+        "name": "upper_torso",
+        "path": "upper_torso_rev_0004.stl",
+        "bytes": 2014889,
+        "sha256": "7e62ab1a71f7f1ac469df568f4c094325a8cd0f5160c8859f0c9d6be25adb75a"
+      }
+    ]
+  },
+  "git": {
+    "commit": "8d41d4c75539a9f12b3141cc5dc3e65818bf57b7",
+    "dirty": true
+  },
+  "counts": {
+    "png": 11,
+    "stl": 0,
+    "artifacts": 11
+  },
+  "artifacts": [
+    {
+      "path": "torso_bottom.png",
+      "bytes": 9741,
+      "sha256": "1adf6d6918fee32afc6fa9da53c64235cbc5b4a272815c803ce2e1f6502e8f12"
+    },
+    {
+      "path": "torso_corner_section.png",
+      "bytes": 49412,
+      "sha256": "f26aefd63994e329f38bdbe017ac9124fe2bc3694eb73df8c0b7532f10354de2"
+    },
+    {
+      "path": "torso_exploded.png",
+      "bytes": 59070,
+      "sha256": "b1d167b3d2b4a13cbce86ddd6db137e6d82eb37728e75a491b5e4d9ccffda315"
+    },
+    {
+      "path": "torso_front.png",
+      "bytes": 8325,
+      "sha256": "4ac52280fff66e37f59104dcc5bcf3830cced9b43026472d1e2675bcdac8ecf0"
+    },
+    {
+      "path": "torso_isometric.png",
+      "bytes": 53047,
+      "sha256": "876a8636cda161a6b34240ddbcc323a5385ca1caf7ade49ef7996dc8fcae1895"
+    },
+    {
+      "path": "torso_left.png",
+      "bytes": 8218,
+      "sha256": "301de2bd46908316313f17c3fe3d8f492124e7c729aa91a73ec98a16c6561959"
+    },
+    {
+      "path": "torso_mid.png",
+      "bytes": 32952,
+      "sha256": "9b40297e0ca13e66caf985ec1858e1263a5c9eb52aecc9c95f4ac2bb18b723ac"
+    },
+    {
+      "path": "torso_rear.png",
+      "bytes": 8325,
+      "sha256": "4ac52280fff66e37f59104dcc5bcf3830cced9b43026472d1e2675bcdac8ecf0"
+    },
+    {
+      "path": "torso_right.png",
+      "bytes": 8218,
+      "sha256": "301de2bd46908316313f17c3fe3d8f492124e7c729aa91a73ec98a16c6561959"
+    },
+    {
+      "path": "torso_top.png",
+      "bytes": 8318,
+      "sha256": "f3e25c47d3b400f925bd1ae678e4ce89ced02ebbecd0ac410c8f238cdec03df4"
+    },
+    {
+      "path": "torso_upper.png",
+      "bytes": 56064,
+      "sha256": "fd2f3312e4977c38e7d47d377b18032d250769672966bef537afdec541e2e44f"
+    }
+  ]
+}

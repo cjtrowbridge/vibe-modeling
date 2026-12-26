@@ -1,0 +1,355 @@
+{
+  "schema_version": 1,
+  "primary_assembly": "torso",
+  "review_dispatch_id": 90,
+  "assemblies": [
+    {
+      "assembly_id": "torso",
+      "role": "product",
+      "members": [
+        {
+          "assembly_id": "mid_torso_unit",
+          "transform": {
+            "translate": [
+              0,
+              0,
+              0
+            ],
+            "rotate": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assembly_id": "upper_torso_unit",
+          "transform": {
+            "translate": [
+              0,
+              0,
+              0
+            ],
+            "rotate": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "assembly_id": "mid_torso_unit",
+      "role": "mid_torso",
+      "members": [
+        {
+          "part_id": 1,
+          "transform": {
+            "translate": [
+              0,
+              0,
+              54
+            ],
+            "rotate": [
+              180,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "assembly_id": "upper_torso_unit",
+      "role": "upper_torso",
+      "members": [
+        {
+          "part_id": 2,
+          "transform": {
+            "translate": [
+              0,
+              0,
+              54
+            ],
+            "rotate": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "interfaces": [
+    {
+      "interface_id": "rim_joint",
+      "owner_assembly": "torso",
+      "type": "four_corner_screws",
+      "split_policy": "intentionally_terminated",
+      "local_frame": {
+        "translate": [
+          0,
+          0,
+          54
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "engages_parts": [
+        "mid_torso",
+        "upper_torso"
+      ]
+    },
+    {
+      "interface_id": "pi_pelvis",
+      "owner_assembly": "mid_torso_unit",
+      "type": "baseplate_mount",
+      "split_policy": "intentionally_terminated",
+      "local_frame": {
+        "translate": [
+          0,
+          0,
+          7
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "engages_parts": [
+        "mid_torso"
+      ]
+    },
+    {
+      "interface_id": "battery_and_face_modules",
+      "owner_assembly": "upper_torso_unit",
+      "type": "electronics_mount",
+      "split_policy": "intentionally_terminated",
+      "local_frame": {
+        "translate": [
+          0,
+          0,
+          61
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "engages_parts": [
+        "upper_torso"
+      ]
+    }
+  ],
+  "views": [
+    {
+      "name": "front",
+      "projection": "o",
+      "camera": [
+        0,
+        0,
+        65,
+        90,
+        0,
+        270,
+        650
+      ],
+      "assembly_view": "front",
+      "assembly_view_id": 0,
+      "show_proxies": false
+    },
+    {
+      "name": "rear",
+      "projection": "o",
+      "camera": [
+        0,
+        0,
+        65,
+        90,
+        0,
+        90,
+        650
+      ],
+      "assembly_view": "rear",
+      "assembly_view_id": 0,
+      "show_proxies": false
+    },
+    {
+      "name": "left",
+      "projection": "o",
+      "camera": [
+        0,
+        0,
+        65,
+        90,
+        0,
+        0,
+        650
+      ],
+      "assembly_view": "left",
+      "assembly_view_id": 0,
+      "show_proxies": false
+    },
+    {
+      "name": "right",
+      "projection": "o",
+      "camera": [
+        0,
+        0,
+        65,
+        90,
+        0,
+        180,
+        650
+      ],
+      "assembly_view": "right",
+      "assembly_view_id": 0,
+      "show_proxies": false
+    },
+    {
+      "name": "isometric",
+      "projection": "o",
+      "camera": [
+        0,
+        0,
+        65,
+        60,
+        0,
+        230,
+        650
+      ],
+      "assembly_view": "isometric",
+      "assembly_view_id": 0,
+      "show_proxies": false
+    },
+    {
+      "name": "mid",
+      "projection": "o",
+      "camera": [
+        0,
+        0,
+        65,
+        55,
+        0,
+        230,
+        650
+      ],
+      "assembly_view": "mid",
+      "assembly_view_id": 1,
+      "show_proxies": false
+    },
+    {
+      "name": "upper",
+      "projection": "o",
+      "camera": [
+        0,
+        0,
+        65,
+        48,
+        0,
+        230,
+        650
+      ],
+      "assembly_view": "upper",
+      "assembly_view_id": 2,
+      "show_proxies": false
+    },
+    {
+      "name": "corner_section",
+      "projection": "o",
+      "camera": [
+        0,
+        0,
+        65,
+        70,
+        0,
+        50,
+        650
+      ],
+      "assembly_view": "corner_section",
+      "assembly_view_id": 4,
+      "show_proxies": false
+    },
+    {
+      "name": "exploded",
+      "projection": "o",
+      "camera": [
+        0,
+        0,
+        65,
+        60,
+        0,
+        230,
+        650
+      ],
+      "assembly_view": "exploded",
+      "assembly_view_id": 3,
+      "show_proxies": false
+    },
+    {
+      "name": "top",
+      "projection": "o",
+      "camera": [
+        0,
+        0,
+        65,
+        0,
+        0,
+        0,
+        650
+      ],
+      "assembly_view": "top",
+      "assembly_view_id": 0,
+      "show_proxies": false
+    },
+    {
+      "name": "bottom",
+      "projection": "o",
+      "camera": [
+        0,
+        0,
+        65,
+        180,
+        0,
+        0,
+        650
+      ],
+      "assembly_view": "bottom",
+      "assembly_view_id": 0,
+      "show_proxies": false
+    }
+  ],
+  "view_sets": {
+    "compact": [
+      "front",
+      "rear",
+      "left",
+      "right",
+      "isometric",
+      "mid",
+      "upper",
+      "corner_section"
+    ],
+    "full": [
+      "front",
+      "rear",
+      "left",
+      "right",
+      "isometric",
+      "mid",
+      "upper",
+      "corner_section",
+      "exploded",
+      "top",
+      "bottom"
+    ]
+  },
+  "geometry_exports": []
+}

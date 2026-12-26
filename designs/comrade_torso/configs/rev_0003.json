@@ -1,0 +1,12 @@
+{
+  "revision": "rev_0003",
+  "flare_rise": 40,
+  "end_angle": 22.5,
+  "side_angle": 45,
+  "rim_height": 7,
+  "gauge": 7,
+  "stack_clearance": 120,
+  "modular_front": true,
+  "through_joint": true,
+  "flush_routing": true
+}

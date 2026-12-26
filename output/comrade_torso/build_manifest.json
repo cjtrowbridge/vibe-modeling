@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "build_scope": "complete",
+  "design": "comrade_torso",
+  "revision": "rev_0004",
+  "destination": "current",
+  "generated_at_utc": "2026-12-10T18:40:22.025750+00:00",
+  "config": {
+    "path": "designs/comrade_torso/configs/rev_0004.json",
+    "sha256": "ad0cc6171330baa2d0934735e5b90ae9c5117b3dae745bedb3bcb2a1947ae8c7"
+  },
+  "parts_manifest": {
+    "path": "designs/comrade_torso/parts.json",
+    "sha256": "392cd05b96685fe832495804546a2920d19abab265123617ce06133059fa575b"
+  },
+  "source": {
+    "path": "designs/comrade_torso/src",
+    "sha256": "20cc2fdd497dd2ce318f4920618c4b66c89da73e15a4e4114540d37262d07aee",
+    "main_scad": "designs/comrade_torso/src/main.scad"
+  },
+  "git": {
+    "commit": "8d41d4c75539a9f12b3141cc5dc3e65818bf57b7",
+    "dirty": true
+  },
+  "openscad": "/tmp/comrade-tools/usr/bin/openscad",
+  "counts": {
+    "parts": 2,
+    "stl": 2,
+    "png": 34,
+    "artifacts": 36
+  },
+  "parts": [
+    {
+      "part_id": 1,
+      "name": "mid_torso",
+      "output_name": "mid_torso_rev_0004"
+    },
+    {
+      "part_id": 2,
+      "name": "upper_torso",
+      "output_name": "upper_torso_rev_0004"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "mid_torso_rev_0004.png",
+      "bytes": 28291,
+      "sha256": "8b663d5d7536071042b082144317612467625b1833a151f54504bea5552e790c"
+    },
+    {
+      "path": "mid_torso_rev_0004.stl",
+      "bytes": 906320,
+      "sha256": "a6168ccb86446f42382fd726cf8f0f468f6926571eb1f64d2e09a3f7b78fa727"
+    },
+    {
+      "path": "mid_torso_rev_0004_inspect_inside_bottom_iso.png",
+      "bytes": 34098,
+      "sha256": "9566f2cbae54ec84bd8b203308d56583883797c4fd8c4a58b5563faaf2d5770e"
+    },
+    {
+      "path": "mid_torso_rev_0004_inspect_inside_bottom_ortho.png",
+      "bytes": 14028,
+      "sha256": "23d87189b07f3464cc39a12332239b0ff1fe9bf59767dbcd57b820121ce33cbf"
+    },
+    {
+      "path": "mid_torso_rev_0004_iso_back_left.png",
+      "bytes": 28512,
+      "sha256": "88d4f4ed28536fc963fef9f1aaad29ddfa3929d0757571e07e560ec4af605110"
+    },
+    {
+      "path": "mid_torso_rev_0004_iso_back_right.png",
+      "bytes": 27386,
+      "sha256": "32bc8254de3398a60bf7c6113c8dcd9f7bf70bb6fcd3e2aa76dae6077988fb6d"
+    },
+    {
+      "path": "mid_torso_rev_0004_iso_bottom_back_left.png",
+      "bytes": 31186,
+      "sha256": "9d246ac78854ccdb3422f4fdea0b43e62194880b66c9bdc285a05230e0f4d512"
+    },
+    {
+      "path": "mid_torso_rev_0004_iso_bottom_back_right.png",
+      "bytes": 31599,
+      "sha256": "2fbbb09eea96139d8ecf71658bcc8fdc857590e2d25d45ab09cfe2e46dd3c443"
+    },
+    {
+      "path": "mid_torso_rev_0004_iso_bottom_front_left.png",
+      "bytes": 31270,
+      "sha256": "8f8f71ba9cd6407938535a5ec7166f68d67cfcadc2489eef3d257958af3d11bf"
+    },
+    {
+      "path": "mid_torso_rev_0004_iso_bottom_front_right.png",
+      "bytes": 31013,
+      "sha256": "cb4c61bd730dfbead3f6c40a482f1efd935824e5de647cf8f93ae856adf717dd"
+    },
+    {
+      "path": "mid_torso_rev_0004_iso_front_left.png",
+      "bytes": 27162,
+      "sha256": "e0653ca93b6b30a86a20f9f03a730d3de84564dc58b452228863bd67738fc4a4"
+    },
+    {
+      "path": "mid_torso_rev_0004_iso_front_right.png",
+      "bytes": 28291,
+      "sha256": "8b663d5d7536071042b082144317612467625b1833a151f54504bea5552e790c"
+    },
+    {
+      "path": "mid_torso_rev_0004_ortho_back.png",
+      "bytes": 7263,
+      "sha256": "63235f6f8601f29303645398f48dd30a49e7486455f1988f2242bb308c6fbadd"
+    },
+    {
+      "path": "mid_torso_rev_0004_ortho_bottom.png",
+      "bytes": 14028,
+      "sha256": "23d87189b07f3464cc39a12332239b0ff1fe9bf59767dbcd57b820121ce33cbf"
+    },
+    {
+      "path": "mid_torso_rev_0004_ortho_front.png",
+      "bytes": 7263,
+      "sha256": "63235f6f8601f29303645398f48dd30a49e7486455f1988f2242bb308c6fbadd"
+    },
+    {
+      "path": "mid_torso_rev_0004_ortho_left.png",
+      "bytes": 6933,
+      "sha256": "ca827d17632ddd9fdbb11570e56fd21921169266aaf45ceb677b8b30523a6a5f"
+    },
+    {
+      "path": "mid_torso_rev_0004_ortho_right.png",
+      "bytes": 6933,
+      "sha256": "ca827d17632ddd9fdbb11570e56fd21921169266aaf45ceb677b8b30523a6a5f"
+    },
+    {
+      "path": "mid_torso_rev_0004_ortho_top.png",
+      "bytes": 10224,
+      "sha256": "9c43e5a77eeb4c3bdb0c5b3931ee35e32e237e827fa6cf167c87167ef58d0392"
+    },
+    {
+      "path": "upper_torso_rev_0004.png",
+      "bytes": 50323,
+      "sha256": "0a2e0aed5faa79333f6ba5b41cd68e25d707a99c28fafc6d8389ae7ec308e732"
+    },
+    {
+      "path": "upper_torso_rev_0004.stl",
+      "bytes": 2014889,
+      "sha256": "7e62ab1a71f7f1ac469df568f4c094325a8cd0f5160c8859f0c9d6be25adb75a"
+    },
+    {
+      "path": "upper_torso_rev_0004_inspect_inside_bottom_iso.png",
+      "bytes": 22486,
+      "sha256": "c776e73a4130127331e33be2755d23fef20de42c37e03e926ddddf89fd5dea03"
+    },
+    {
+      "path": "upper_torso_rev_0004_inspect_inside_bottom_ortho.png",
+      "bytes": 6123,
+      "sha256": "415e740500b60a816b485d9fb552b680e95f0022f1ba9dd965f83030e286ba07"
+    },
+    {
+      "path": "upper_torso_rev_0004_iso_back_left.png",
+      "bytes": 50209,
+      "sha256": "bb931140901ed49f30d3764fbe1d08978780b2b6986ab95b25b53ece4473e9a5"
+    },
+    {
+      "path": "upper_torso_rev_0004_iso_back_right.png",
+      "bytes": 48254,
+      "sha256": "42815a406387d9876e55abb6866c2eb4cb59233edcfb0b8a5dde0fca176df2eb"
+    },
+    {
+      "path": "upper_torso_rev_0004_iso_bottom_back_left.png",
+      "bytes": 36412,
+      "sha256": "9cff4239961473b157a829f000ba73bfa893ac7a6cd8c9724cc7446f7e8eff32"
+    },
+    {
+      "path": "upper_torso_rev_0004_iso_bottom_back_right.png",
+      "bytes": 38125,
+      "sha256": "0876ec7a3d61a835a35849cd76ceac546013b7438d7761c35aae78529f9424fe"
+    },
+    {
+      "path": "upper_torso_rev_0004_iso_bottom_front_left.png",
+      "bytes": 38125,
+      "sha256": "ec7b3deb869d8ae627c4811d5218933ed1c9e4aae8253a9fade2ab643d1939cf"
+    },
+    {
+      "path": "upper_torso_rev_0004_iso_bottom_front_right.png",
+      "bytes": 36410,
+      "sha256": "7ad0eb3dfbcdf04ec283a7b57cda3d8385ebdaa7219d116e3ff60e736d597235"
+    },
+    {
+      "path": "upper_torso_rev_0004_iso_front_left.png",
+      "bytes": 48677,
+      "sha256": "3092370d0236b23ede0170924b33f2fd97eaa2f107fe152fcc0f22b26e13507c"
+    },
+    {
+      "path": "upper_torso_rev_0004_iso_front_right.png",
+      "bytes": 50323,
+      "sha256": "0a2e0aed5faa79333f6ba5b41cd68e25d707a99c28fafc6d8389ae7ec308e732"
+    },
+    {
+      "path": "upper_torso_rev_0004_ortho_back.png",
+      "bytes": 7201,
+      "sha256": "09829542d9feeff7afc68adf58432b99f0521839c3276182c6c4ad528b00c86c"
+    },
+    {
+      "path": "upper_torso_rev_0004_ortho_bottom.png",
+      "bytes": 6123,
+      "sha256": "415e740500b60a816b485d9fb552b680e95f0022f1ba9dd965f83030e286ba07"
+    },
+    {
+      "path": "upper_torso_rev_0004_ortho_front.png",
+      "bytes": 7201,
+      "sha256": "09829542d9feeff7afc68adf58432b99f0521839c3276182c6c4ad528b00c86c"
+    },
+    {
+      "path": "upper_torso_rev_0004_ortho_left.png",
+      "bytes": 7347,
+      "sha256": "45fff08a2dc3e7ae296a7f91374ec946288b86a77acbe4803ead67470c76b1c3"
+    },
+    {
+      "path": "upper_torso_rev_0004_ortho_right.png",
+      "bytes": 7347,
+      "sha256": "45fff08a2dc3e7ae296a7f91374ec946288b86a77acbe4803ead67470c76b1c3"
+    },
+    {
+      "path": "upper_torso_rev_0004_ortho_top.png",
+      "bytes": 6352,
+      "sha256": "3ac6d2a6a561426bbd4afcef71627447e81aadd8841b65675c602b317ad05674"
+    }
+  ]
+}
